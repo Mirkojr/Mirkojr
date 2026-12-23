@@ -6,11 +6,19 @@
 
 - 🌱 I'm currently learning **prisma and next**
 
-- 📫 How to reach me **footsbest@alu.ufc.br**
+- 📫 How to reach me **marcos.alencar.dev@gmail.com**
 
 - ⚡ Fun fact **I am a judô black belt.**
 
-- [Access my portfolio:](https://mirkojr.github.io/Portfolio/)
+- 💼 I'm looking for **an internship or junior developer role, in Fortaleza or remote**
+
+- 🌐 [My portfolio](https://mirkojr.github.io/Portfolio/)
+
+### Projects
+
+- **LabStocker**: inventory, reagent and waste management for UFC labs. JavaScript, Supabase and PostgreSQL. Main developer, private code.
+- **[Smash or Pass](https://github.com/ArthurViniNunes/smash-or-pass)**: recipe app built by a team. I wrote most of the front end in Next.js, React and TypeScript.
+- **[Memory Allocation Simulator](https://github.com/Mirkojr/Alocacao-de-memoria-SO)**: Python simulator of First, Best, Worst and Next Fit. [Live demo](https://alocacao-de-memoria-so.vercel.app)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
